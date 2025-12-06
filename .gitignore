@@ -1,0 +1,54 @@
+# Rust
+target/
+Cargo.lock
+**/*.rs.bk
+*.pdb
+
+# Anchor
+.anchor/
+test-ledger/
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/
+
+# Database
+*.db
+*.sqlite
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+dist/
+.npm/
+
+# Build artifacts
+*.so
+*.dylib
+*.dll
+
+# Keys (NEVER commit)
+*.key
+*.pem
+id.json
+keypair.json
+
+# Backups
+*.bak
+*.backup
