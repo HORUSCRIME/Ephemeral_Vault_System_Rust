@@ -320,52 +320,7 @@ Verify PostgreSQL is running:
 sudo systemctl status postgresql
 ```
 
-## License
 
-This project is proprietary and confidential. All rights reserved by GoQuant.
 
-## Support
 
-- **Email**: support@goquant.io
-- **Documentation**: https://docs.ephemeralvault.com
-- **Issues**: Create an issue in the repository
 
-## Acknowledgments
-
-- Solana Foundation for blockchain infrastructure
-- Anchor framework for smart contract development
-- Rust community for excellent tooling
-
----
-
-**Note**: This is a production-ready implementation for the GoQuant recruitment assignment. All components are fully functional and tested.
-
-## Video Demonstration
-
-A 10-15 minute video demonstration covering:
-- Architecture overview
-- Live session creation and trading
-- Code walkthrough
-- Security features
-- Edge case handling
-
-[Video Link: To be provided upon submission]
-
-## Submission Checklist
-
-- ✅ Complete source code
-- ✅ Anchor smart contract with all instructions
-- ✅ Rust backend with all services
-- ✅ Database migrations
-- ✅ Comprehensive documentation
-- ✅ Test suite
-- ✅ Deployment guide
-- ✅ Security analysis
-- ✅ API reference
-- ✅ Architecture diagrams
-
-## Contact
-
-For questions about this submission:
-- **Email**: careers@goquant.io
-- **CC**: himanshu.vairagade@goquant.io
